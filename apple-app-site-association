@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "C6MFV2ZNPW.com.akshatthapliyal.MusiStash",
+        "paths": [
+          "/reset-password",
+          "/reset-password/*",
+          "/auth/callback",
+          "/auth/callback/*"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "C6MFV2ZNPW.com.akshatthapliyal.MusiStash"
+    ]
+  }
+}
+

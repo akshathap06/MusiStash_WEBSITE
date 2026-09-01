@@ -1,0 +1,67 @@
+
+{
+  "build": {
+    "env": {
+      "VITE_API_URL": "https://musistash-platform-production-3168.up.railway.app",
+      "VITE_GOOGLE_CLIENT_ID": "767080964358-cknd1jasah1f30ahivbm43mc7ch1pu5c.apps.googleusercontent.com"
+    }
+  },
+  "env": {
+    "VITE_API_URL": "https://musistash-platform-production-3168.up.railway.app",
+    "VITE_GOOGLE_CLIENT_ID": "767080964358-cknd1jasah1f30ahivbm43mc7ch1pu5c.apps.googleusercontent.com"
+  },
+  "rewrites": [
+    {
+      "source": "/stripe-success",
+      "destination": "/stripe-success.html"
+    },
+    {
+      "source": "/stripe-refresh",
+      "destination": "/stripe-refresh.html"
+    },
+    {
+      "source": "/reset-password",
+      "destination": "/reset-password.html"
+    },
+    {
+      "source": "/((?!stripe-|reset-password|.*\\..*).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        }
+      ]
+    }
+  ]
+}

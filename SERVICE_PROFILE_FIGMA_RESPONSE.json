@@ -1,0 +1,384 @@
+{
+  "serviceProfileRestyling": {
+    "metadata": {
+      "designedBy": "Apple/Kalshi/Meta-inspired Dark Theme",
+      "date": "2025-11-20",
+      "version": "2.0",
+      "notes": "Clean, minimal dark theme with subtle elevation, refined purple accent, and clear hierarchy. Inspired by Apple Wallet, Kalshi, and Meta's dark UIs."
+    },
+    
+    "profileTypeTabs": {
+      "container": {
+        "backgroundColor": "#15151C",
+        "borderRadius": "14px",
+        "padding": "3px",
+        "gap": "2px",
+        "marginBottom": "20px",
+        "marginTop": "12px"
+      },
+      "inactiveTab": {
+        "backgroundColor": "transparent",
+        "color": "#8E8E93",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "paddingVertical": "9px",
+        "paddingHorizontal": "16px",
+        "borderRadius": "11px"
+      },
+      "activeTab": {
+        "backgroundColor": "#8B5CF6",
+        "color": "#FFFFFF",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "shadowColor": "#000000",
+        "shadowOffset": {"width": "0", "height": "1"},
+        "shadowOpacity": "0.15",
+        "shadowRadius": "2"
+      }
+    },
+    
+    "editServiceProfileButton": {
+      "backgroundColor": "#8B5CF6",
+      "color": "#FFFFFF",
+      "fontSize": "15px",
+      "fontWeight": "600",
+      "paddingVertical": "13px",
+      "paddingHorizontal": "20px",
+      "borderRadius": "12px",
+      "minHeight": "48px",
+      "shadowColor": "#000000",
+      "shadowOffset": {"width": "0", "height": "2"},
+      "shadowOpacity": "0.12",
+      "shadowRadius": "4"
+    },
+    
+    "statsCards": {
+      "container": {
+        "paddingHorizontal": "20px",
+        "marginBottom": "20px"
+      },
+      "card": {
+        "backgroundColor": "#15151C",
+        "borderRadius": "16px",
+        "padding": "20px",
+        "borderWidth": "0",
+        "borderColor": "transparent"
+      },
+      "statItem": {
+        "iconSize": "22px",
+        "iconColors": {
+          "projects": "#8B5CF6",
+          "rating": "#FFB340",
+          "reviews": "#34C759"
+        }
+      },
+      "statValue": {
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "color": "#FFFFFF",
+        "marginTop": "6px",
+        "textAlign": "center",
+        "letterSpacing": "-0.4"
+      },
+      "statLabel": {
+        "fontSize": "13px",
+        "color": "#8E8E93",
+        "marginTop": "3px",
+        "textAlign": "center",
+        "fontWeight": "500"
+      }
+    },
+    
+    "serviceProviderCard": {
+      "container": {
+        "backgroundColor": "#15151C",
+        "borderRadius": "16px",
+        "padding": "20px",
+        "marginBottom": "20px",
+        "borderWidth": "0",
+        "borderColor": "transparent",
+        "borderLeftWidth": "3px",
+        "borderLeftColor": "#8B5CF6"
+      },
+      "iconContainer": {
+        "width": "56px",
+        "height": "56px",
+        "borderRadius": "28px",
+        "backgroundColor": "rgba(139, 92, 246, 0.12)",
+        "iconSize": "28px",
+        "iconColor": "#8B5CF6"
+      },
+      "serviceName": {
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "color": "#FFFFFF",
+        "marginBottom": "4px",
+        "letterSpacing": "-0.4"
+      },
+      "serviceType": {
+        "fontSize": "15px",
+        "color": "#A78BFA",
+        "marginBottom": "6px",
+        "fontWeight": "500"
+      },
+      "serviceStatus": {
+        "fontSize": "13px",
+        "color": "#8E8E93",
+        "fontWeight": "500",
+        "statusColors": {
+          "approved": "#34C759",
+          "pending": "#FFB340",
+          "rejected": "#FF3B30"
+        }
+      },
+      "serviceDescription": {
+        "fontSize": "15px",
+        "color": "#AEAEB2",
+        "lineHeight": "21px",
+        "marginBottom": "18px"
+      }
+    },
+    
+    "serviceActionButtons": {
+      "editServiceButton": {
+        "backgroundColor": "transparent",
+        "borderWidth": "1px",
+        "borderColor": "rgba(255, 255, 255, 0.12)",
+        "borderRadius": "12px",
+        "paddingVertical": "12px",
+        "paddingHorizontal": "16px",
+        "iconColor": "#FFFFFF",
+        "textColor": "#FFFFFF",
+        "fontSize": "15px",
+        "fontWeight": "600"
+      },
+      "viewRequestsButton": {
+        "backgroundColor": "#8B5CF6",
+        "borderRadius": "12px",
+        "paddingVertical": "12px",
+        "paddingHorizontal": "16px",
+        "iconColor": "#FFFFFF",
+        "textColor": "#FFFFFF",
+        "fontSize": "15px",
+        "fontWeight": "600"
+      }
+    },
+    
+    "setupProgress": {
+      "container": {
+        "backgroundColor": "#15151C",
+        "borderRadius": "16px",
+        "padding": "24px",
+        "marginVertical": "20px",
+        "borderWidth": "0",
+        "borderColor": "transparent",
+        "shadowColor": "#000000",
+        "shadowOffset": {"width": "0", "height": "2"},
+        "shadowOpacity": "0.08",
+        "shadowRadius": "8"
+      },
+      "header": {
+        "title": {
+          "fontSize": "20px",
+          "fontWeight": "600",
+          "color": "#FFFFFF",
+          "marginBottom": "6px",
+          "letterSpacing": "-0.4"
+        },
+        "subtitle": {
+          "fontSize": "15px",
+          "color": "#8E8E93",
+          "lineHeight": "21px",
+          "fontWeight": "400"
+        }
+      },
+      "stepIcons": {
+        "completed": {
+          "iconName": "checkmark-circle",
+          "iconSize": "28px",
+          "iconColor": "#34C759"
+        },
+        "current": {
+          "width": "28px",
+          "height": "28px",
+          "borderRadius": "14px",
+          "backgroundColor": "#007AFF",
+          "shadowColor": "transparent",
+          "shadowOffset": {"width": "0", "height": "0"},
+          "shadowOpacity": "0",
+          "shadowRadius": "0",
+          "numberColor": "#FFFFFF",
+          "numberFontSize": "15px",
+          "numberFontWeight": "600"
+        },
+        "pending": {
+          "width": "28px",
+          "height": "28px",
+          "borderRadius": "14px",
+          "backgroundColor": "#1C1C1E",
+          "borderWidth": "1.5px",
+          "borderColor": "rgba(255, 255, 255, 0.15)",
+          "numberColor": "#8E8E93",
+          "numberFontSize": "15px",
+          "numberFontWeight": "600"
+        }
+      },
+      "connector": {
+        "width": "1.5px",
+        "backgroundColor": "rgba(255, 255, 255, 0.1)",
+        "backgroundColorCompleted": "#34C759",
+        "marginVertical": "6px"
+      },
+      "stepTitle": {
+        "fontSize": "17px",
+        "fontWeight": "600",
+        "color": "#FFFFFF",
+        "colorCompleted": "#FFFFFF",
+        "colorCurrent": "#007AFF",
+        "marginRight": "10px",
+        "letterSpacing": "-0.4"
+      },
+      "stepDescription": {
+        "fontSize": "15px",
+        "color": "#8E8E93",
+        "lineHeight": "21px",
+        "marginBottom": "12px",
+        "fontWeight": "400"
+      },
+      "badges": {
+        "completed": {
+          "backgroundColor": "rgba(52, 199, 89, 0.15)",
+          "paddingHorizontal": "10px",
+          "paddingVertical": "4px",
+          "borderRadius": "6px",
+          "textColor": "#34C759",
+          "fontSize": "13px",
+          "fontWeight": "600"
+        },
+        "inProgress": {
+          "backgroundColor": "rgba(0, 122, 255, 0.15)",
+          "paddingHorizontal": "10px",
+          "paddingVertical": "4px",
+          "borderRadius": "6px",
+          "textColor": "#007AFF",
+          "fontSize": "13px",
+          "fontWeight": "600"
+        }
+      },
+      "actionButton": {
+        "backgroundColor": "#007AFF",
+        "paddingHorizontal": "20px",
+        "paddingVertical": "12px",
+        "borderRadius": "12px",
+        "shadowColor": "#000000",
+        "shadowOffset": {"width": "0", "height": "2"},
+        "shadowOpacity": "0.12",
+        "shadowRadius": "4",
+        "textColor": "#FFFFFF",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "gap": "6px",
+        "iconSize": "16px",
+        "iconColor": "#FFFFFF"
+      },
+      "warningBox": {
+        "backgroundColor": "rgba(255, 179, 64, 0.12)",
+        "borderWidth": "0",
+        "borderColor": "transparent",
+        "borderRadius": "12px",
+        "padding": "16px",
+        "marginTop": "16px",
+        "gap": "12px",
+        "iconSize": "20px",
+        "iconColor": "#FFB340",
+        "textColor": "#FFB340",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "21px"
+      },
+      "successBox": {
+        "backgroundColor": "rgba(52, 199, 89, 0.12)",
+        "borderWidth": "0",
+        "borderColor": "transparent",
+        "borderRadius": "12px",
+        "padding": "16px",
+        "marginTop": "16px",
+        "gap": "12px",
+        "iconSize": "22px",
+        "iconColor": "#34C759",
+        "textColor": "#34C759",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "21px"
+      }
+    },
+    
+    "colorPalette": {
+      "backgrounds": {
+        "main": "#000000",
+        "cardPrimary": "#15151C",
+        "cardSecondary": "#1C1C1E",
+        "statsCard": "#15151C",
+        "tabContainer": "#15151C",
+        "stepIconPending": "#1C1C1E"
+      },
+      "borders": {
+        "primary": "#8B5CF6",
+        "secondary": "rgba(255, 255, 255, 0.12)",
+        "subtle": "rgba(255, 255, 255, 0.08)",
+        "stepIcon": "rgba(255, 255, 255, 0.15)"
+      },
+      "accents": {
+        "purple": "#8B5CF6",
+        "blue": "#007AFF",
+        "greenSuccess": "#34C759",
+        "greenStats": "#34C759",
+        "yellow": "#FFB340",
+        "red": "#FF3B30"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#AEAEB2",
+        "tertiary": "#8E8E93",
+        "muted": "#636366",
+        "disabled": "#48484A"
+      }
+    },
+    
+    "typography": {
+      "fontFamily": {
+        "primary": "-apple-system, SF Pro Display, system-ui, sans-serif",
+        "secondary": "-apple-system, SF Pro Text, system-ui, sans-serif"
+      },
+      "letterSpacing": {
+        "tight": "-0.4",
+        "normal": "0",
+        "wide": "0.3"
+      }
+    },
+    
+    "spacing": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px"
+    },
+    
+    "shadows": {
+      "sm": "0px 1px 2px rgba(0, 0, 0, 0.12)",
+      "md": "0px 2px 8px rgba(0, 0, 0, 0.08)",
+      "lg": "0px 4px 16px rgba(0, 0, 0, 0.12)",
+      "colored": {
+        "purple": "0px 2px 8px rgba(139, 92, 246, 0.15)",
+        "blue": "0px 2px 8px rgba(0, 122, 255, 0.15)"
+      }
+    },
+    
+    "implementationNotes": {
+      "changes": "Complete visual refresh with Apple/Kalshi/Meta-inspired dark theme. Removed loud borders and glows, using subtle elevation and refined spacing. Purple accent is more restrained. Stats cards are cleaner with better icon-to-text hierarchy. Setup progress uses Apple-style stepper with clear visual states.",
+      "considerations": "All touch targets maintain 44px minimum. Typography uses SF Pro system font with proper letter-spacing. Colors are more desaturated for premium feel. Shadows are subtle and used sparingly for depth.",
+      "interactions": "Tab switches use subtle background fills. Buttons have clear pressed states via opacity. Step icons have distinct completed/current/pending states without excessive decoration."
+    }
+  }
+}

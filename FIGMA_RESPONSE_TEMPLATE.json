@@ -1,0 +1,386 @@
+{
+  "figmaRestylingResponse": {
+    "metadata": {
+      "designedBy": "Figma AI",
+      "date": "YYYY-MM-DD",
+      "version": "1.0",
+      "notes": "Add any design philosophy or reasoning here"
+    },
+    
+    "colorPalette": {
+      "backgrounds": {
+        "main": "#000000",
+        "secondary": "#0F1419",
+        "card": "#1A2028",
+        "input": "#1A2028",
+        "gradient": {
+          "start": "#1a1a1a",
+          "end": "#2d2d2d"
+        }
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#E1E8ED",
+        "muted": "#8899A6",
+        "placeholder": "#6B7280",
+        "hint": "#94A3B8"
+      },
+      "accents": {
+        "primary": "#8B5CF6",
+        "secondary": "#1D9BF0",
+        "success": "#00BA88",
+        "error": "#EF4444",
+        "warning": "#F59E0B"
+      },
+      "borders": {
+        "default": "rgba(255, 255, 255, 0.1)",
+        "focused": "rgba(139, 92, 246, 0.3)",
+        "input": "rgba(255, 255, 255, 0.12)"
+      }
+    },
+    
+    "typography": {
+      "screenTitle": {
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "color": "#FFFFFF",
+        "letterSpacing": "-0.5px",
+        "lineHeight": "auto"
+      },
+      "sectionTitle": {
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "color": "#FFFFFF",
+        "letterSpacing": "-0.5px",
+        "lineHeight": "auto"
+      },
+      "profileName": {
+        "fontSize": "28px",
+        "fontWeight": "800",
+        "color": "#FFFFFF",
+        "letterSpacing": "-0.6px",
+        "lineHeight": "auto"
+      },
+      "fieldLabel": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#E1E8ED",
+        "letterSpacing": "0.2px",
+        "textTransform": "uppercase",
+        "lineHeight": "auto"
+      },
+      "inputText": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "#FFFFFF",
+        "letterSpacing": "0",
+        "lineHeight": "auto"
+      },
+      "buttonText": {
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "color": "#FFFFFF",
+        "letterSpacing": "-0.3px",
+        "lineHeight": "auto"
+      },
+      "tabText": {
+        "fontSize": "16px",
+        "fontWeight": {
+          "active": "700",
+          "inactive": "600"
+        },
+        "color": {
+          "active": "#FFFFFF",
+          "inactive": "#8899A6"
+        },
+        "letterSpacing": "0",
+        "lineHeight": "auto"
+      },
+      "statsNumber": {
+        "fontSize": "22px",
+        "fontWeight": "800",
+        "color": "#FFFFFF",
+        "letterSpacing": "0",
+        "lineHeight": "auto"
+      },
+      "statsLabel": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "color": "#8899A6",
+        "letterSpacing": "0",
+        "lineHeight": "auto"
+      },
+      "hintText": {
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "color": "#8899A6",
+        "letterSpacing": "0",
+        "lineHeight": "18px"
+      },
+      "tagText": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": {
+          "selected": "#FFFFFF",
+          "unselected": "#A78BFA"
+        },
+        "letterSpacing": "0",
+        "lineHeight": "auto"
+      }
+    },
+    
+    "spacing": {
+      "screen": {
+        "horizontal": "20px",
+        "top": "28px",
+        "bottom": "50px"
+      },
+      "section": {
+        "marginTop": "36px",
+        "marginBottom": "20px"
+      },
+      "field": {
+        "marginBottom": "24px"
+      },
+      "card": {
+        "padding": "24px"
+      },
+      "input": {
+        "padding": "18px"
+      },
+      "button": {
+        "paddingVertical": "18px",
+        "paddingHorizontal": "24px"
+      },
+      "grid": {
+        "gap": "12px"
+      },
+      "tag": {
+        "gap": "10px"
+      }
+    },
+    
+    "components": {
+      "input": {
+        "default": {
+          "backgroundColor": "#1A2028",
+          "borderWidth": "1.5px",
+          "borderColor": "rgba(255, 255, 255, 0.1)",
+          "borderRadius": "14px",
+          "padding": "18px",
+          "minHeight": "56px",
+          "shadow": {
+            "color": "#000",
+            "offset": { "width": 0, "height": 1 },
+            "opacity": 0.05,
+            "radius": 2
+          }
+        },
+        "focused": {
+          "borderColor": "rgba(139, 92, 246, 0.5)"
+        },
+        "multiline": {
+          "minHeight": "120px",
+          "textAlignVertical": "top",
+          "paddingTop": "18px"
+        }
+      },
+      
+      "button": {
+        "primary": {
+          "backgroundColor": "#8B5CF6",
+          "borderRadius": "16px",
+          "padding": "20px",
+          "shadow": {
+            "color": "#8B5CF6",
+            "offset": { "width": 0, "height": 3 },
+            "opacity": 0.3,
+            "radius": 5
+          }
+        },
+        "secondary": {
+          "backgroundColor": "#1D9BF0",
+          "borderRadius": "16px",
+          "padding": "20px",
+          "shadow": {
+            "color": "#1D9BF0",
+            "offset": { "width": 0, "height": 3 },
+            "opacity": 0.3,
+            "radius": 5
+          }
+        },
+        "success": {
+          "backgroundColor": "#00BA88",
+          "borderRadius": "14px",
+          "padding": "18px",
+          "shadow": {
+            "color": "#00BA88",
+            "offset": { "width": 0, "height": 3 },
+            "opacity": 0.3,
+            "radius": 5
+          }
+        },
+        "destructive": {
+          "backgroundColor": "#EF4444",
+          "borderRadius": "16px",
+          "padding": "20px",
+          "shadow": {
+            "color": "#EF4444",
+            "offset": { "width": 0, "height": 3 },
+            "opacity": 0.3,
+            "radius": 5
+          }
+        },
+        "outline": {
+          "backgroundColor": "transparent",
+          "borderWidth": "1.5px",
+          "borderColor": "rgba(255, 255, 255, 0.12)",
+          "borderRadius": "12px",
+          "padding": "14px"
+        },
+        "disabled": {
+          "backgroundColor": "#1A2028",
+          "opacity": 0.5
+        }
+      },
+      
+      "card": {
+        "default": {
+          "backgroundColor": "#1A2028",
+          "borderRadius": "16px",
+          "padding": "24px",
+          "borderWidth": "1.5px",
+          "borderColor": "rgba(255, 255, 255, 0.1)",
+          "shadow": {
+            "color": "#000",
+            "offset": { "width": 0, "height": 2 },
+            "opacity": 0.08,
+            "radius": 4
+          }
+        },
+        "elevated": {
+          "backgroundColor": "#1A2028",
+          "borderRadius": "18px",
+          "padding": "28px",
+          "borderWidth": "1.5px",
+          "borderColor": "rgba(255, 255, 255, 0.1)",
+          "shadow": {
+            "color": "#000",
+            "offset": { "width": 0, "height": 3 },
+            "opacity": 0.1,
+            "radius": 6
+          }
+        }
+      },
+      
+      "tag": {
+        "selected": {
+          "backgroundColor": "#7C3AED",
+          "borderRadius": "10px",
+          "paddingHorizontal": "14px",
+          "paddingVertical": "10px",
+          "shadow": {
+            "color": "#7C3AED",
+            "offset": { "width": 0, "height": 2 },
+            "opacity": 0.3,
+            "radius": 3
+          }
+        },
+        "unselected": {
+          "backgroundColor": "rgba(124, 58, 237, 0.12)",
+          "borderWidth": "1.5px",
+          "borderColor": "rgba(124, 58, 237, 0.3)",
+          "borderRadius": "10px",
+          "paddingHorizontal": "14px",
+          "paddingVertical": "8px"
+        }
+      },
+      
+      "tab": {
+        "active": {
+          "backgroundColor": "#8B5CF6",
+          "borderRadius": "20px",
+          "paddingHorizontal": "20px",
+          "paddingVertical": "12px"
+        },
+        "inactive": {
+          "backgroundColor": "transparent",
+          "borderRadius": "20px",
+          "paddingHorizontal": "20px",
+          "paddingVertical": "12px"
+        }
+      },
+      
+      "providerTypeButton": {
+        "inactive": {
+          "backgroundColor": "#1A2028",
+          "borderWidth": "1.5px",
+          "borderColor": "rgba(255, 255, 255, 0.12)",
+          "borderRadius": "12px",
+          "paddingHorizontal": "20px",
+          "paddingVertical": "14px"
+        },
+        "active": {
+          "backgroundColor": "#1D9BF0",
+          "borderColor": "#1D9BF0",
+          "borderRadius": "12px",
+          "paddingHorizontal": "20px",
+          "paddingVertical": "14px",
+          "shadow": {
+            "color": "#1D9BF0",
+            "offset": { "width": 0, "height": 2 },
+            "opacity": 0.3,
+            "radius": 4
+          }
+        }
+      },
+      
+      "serviceCard": {
+        "backgroundColor": "#1A2028",
+        "borderRadius": "16px",
+        "padding": "24px",
+        "borderWidth": "1.5px",
+        "borderColor": "rgba(255, 255, 255, 0.1)",
+        "marginBottom": "20px",
+        "shadow": {
+          "color": "#000",
+          "offset": { "width": 0, "height": 2 },
+          "opacity": 0.08,
+          "radius": 4
+        }
+      },
+      
+      "mediaButton": {
+        "backgroundColor": "#1A2028",
+        "borderRadius": "14px",
+        "padding": "16px",
+        "borderWidth": "1.5px",
+        "borderColor": "rgba(255, 255, 255, 0.1)",
+        "shadow": {
+          "color": "#000",
+          "offset": { "width": 0, "height": 1 },
+          "opacity": 0.05,
+          "radius": 2
+        }
+      }
+    },
+    
+    "additionalVisuals": {
+      "gradients": [
+        {
+          "name": "Background Gradient",
+          "colors": ["#1a1a1a", "#2d2d2d"],
+          "type": "linear",
+          "angle": "180deg"
+        }
+      ],
+      "animations": {
+        "note": "Add any animation suggestions here (e.g., button press, tab switch)"
+      },
+      "newPatterns": {
+        "note": "Describe any new visual patterns or design elements added"
+      }
+    }
+  }
+}
+

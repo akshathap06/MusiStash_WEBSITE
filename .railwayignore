@@ -1,0 +1,42 @@
+# Old backend (replaced by api-gateway)
+backend/
+
+# Large assets
+*.mp4
+*.mp3
+*.zip
+
+# Documentation and scripts
+deploy-*.sh
+
+# Test files
+test_*.py
+test-*.js
+test*.html
+
+# Other project directories
+ms_final_draft_edit/
+musistash-mobile-clean/
+MS_AM_Dash/
+ios/
+scripts/
+supabase/
+
+# Build artifacts (will be rebuilt)
+dist/
+*.tsbuildinfo
+node_modules/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.cursor/
+
+# Storybook (not needed for production build)
+.storybook/
+
+# Git
+.git/

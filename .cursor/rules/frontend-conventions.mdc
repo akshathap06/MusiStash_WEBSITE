@@ -1,0 +1,34 @@
+---
+description: Frontend coding conventions for MusiStash React app
+globs: "MUSISTASHWEB/src/**/*.{ts,tsx}"
+---
+
+# Frontend Conventions
+
+## Component Structure
+- Pages live in `src/pages/` (flat) and `src/pages/internal/` (internal portal)
+- Reusable UI in `src/components/ui/` (shadcn/ui based)
+- Layout components in `src/components/layout/`
+- Use TypeScript interfaces for all props and API responses
+
+## Styling
+- Tailwind CSS utility classes only — no CSS modules or styled-components
+- Use `cn()` from `@/lib/utils` for conditional classes
+- Follow shadcn/ui patterns for new components (Radix + CVA)
+- Framer Motion for animations — keep them subtle and performant
+
+## Data Fetching
+- React Query for all API calls — define queries in component or `src/hooks/`
+- Use Axios via the configured instance
+- API endpoints defined in `src/config/api.ts` — never hardcode URLs
+
+## Auth
+- Supabase auth context wraps the app
+- Protected routes check auth state via Supabase client
+- Google OAuth is the primary login method
+
+## Naming
+- PascalCase for components and pages
+- camelCase for functions, variables, hooks
+- kebab-case for file names when non-component
+- Prefix hooks with `use`

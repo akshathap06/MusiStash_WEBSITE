@@ -1,0 +1,64 @@
+# Git
+.git
+.gitignore
+
+# Node.js (rebuilt in Docker)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Test files
+test_*.py
+*_test.py
+tests/
+
+# Old backend
+backend/
+
+# Other project directories
+ms_final_draft_edit/
+musistash-mobile-clean/
+MS_AM_Dash/
+ios/
+scripts/
+supabase/
+
+# Storybook
+.storybook/
+
+# Large media assets
+**/*.mp4
+**/*.mp3
+**/*.zip

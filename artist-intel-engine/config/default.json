@@ -1,0 +1,52 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8090,
+    "threads": 4
+  },
+  "audio": {
+    "target_sample_rate": 44100,
+    "frame_size": 2048,
+    "hop_size": 512
+  },
+  "catalog": {
+    "path": "data/catalog.json"
+  },
+  "venues": {
+    "path": "data/venues.json"
+  },
+  "investors": {
+    "path": "data/investors.json"
+  },
+  "lanes": {
+    "path": "data/lanes"
+  },
+  "onnx": {
+    "enabled": false,
+    "model_path": "models/audio_embed.onnx",
+    "target_sample_rate": 48000
+  },
+  "scoring": {
+    "sound_dna": {
+      "top_k_comps": 10
+    },
+    "market_fit": {
+      "w_lane_fit": 0.40,
+      "w_momentum": 0.20,
+      "w_saturation": 0.20,
+      "w_replayability": 0.20
+    },
+    "venue_ranker": {
+      "top_k": 15,
+      "w_distance": 0.35,
+      "w_capacity": 0.25,
+      "w_tag_match": 0.40
+    },
+    "investor_matcher": {
+      "top_k": 10,
+      "w_stage_fit": 0.40,
+      "w_tag_fit": 0.40,
+      "w_geo_fit": 0.20
+    }
+  }
+}

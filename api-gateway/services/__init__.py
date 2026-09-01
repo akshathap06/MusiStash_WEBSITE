@@ -1,0 +1,15 @@
+from services import (
+    aie_client,
+    musicbrainz,
+    ollama_client,
+    cache,
+    learning_db,
+    predictor,
+    spotify_client,
+    gemini_client,
+    track_analysis_client,
+    musistash_ai,
+    data_collector,
+    discovery_agent,
+    youtube_client,
+)

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "v001", "name": "The Echo", "city": "Los Angeles",
+    "location": {"lat": 34.0870, "lon": -118.2607},
+    "capacity_min": 150, "capacity_max": 350,
+    "tags": ["indie", "alternative", "lo-fi", "dream-pop"],
+    "booking_email": "booking@theecho.com"
+  },
+  {
+    "id": "v002", "name": "Baby's All Right", "city": "Brooklyn",
+    "location": {"lat": 40.7095, "lon": -73.9606},
+    "capacity_min": 200, "capacity_max": 300,
+    "tags": ["indie", "rock", "experimental", "folk"],
+    "booking_email": "shows@babysallright.com"
+  },
+  {
+    "id": "v003", "name": "The Troubadour", "city": "Los Angeles",
+    "location": {"lat": 34.0811, "lon": -118.3890},
+    "capacity_min": 300, "capacity_max": 500,
+    "tags": ["folk", "indie", "singer-songwriter", "rock"],
+    "booking_email": "booking@troubadour.com"
+  },
+  {
+    "id": "v004", "name": "Elsewhere", "city": "Brooklyn",
+    "location": {"lat": 40.7063, "lon": -73.9226},
+    "capacity_min": 100, "capacity_max": 450,
+    "tags": ["electronic", "dance", "synthwave", "bass"],
+    "booking_email": "booking@elsewhere.zone"
+  },
+  {
+    "id": "v005", "name": "Schubas Tavern", "city": "Chicago",
+    "location": {"lat": 41.9394, "lon": -87.6588},
+    "capacity_min": 100, "capacity_max": 165,
+    "tags": ["indie", "folk", "lo-fi", "acoustic"],
+    "booking_email": "talent@lh-st.com"
+  },
+  {
+    "id": "v006", "name": "The Sinclair", "city": "Cambridge",
+    "location": {"lat": 42.3726, "lon": -71.1189},
+    "capacity_min": 300, "capacity_max": 525,
+    "tags": ["indie", "hip-hop", "electronic", "rock"],
+    "booking_email": "booking@sinclair.com"
+  },
+  {
+    "id": "v007", "name": "Vinyl", "city": "Atlanta",
+    "location": {"lat": 33.7480, "lon": -84.3880},
+    "capacity_min": 80, "capacity_max": 200,
+    "tags": ["hip-hop", "r&b", "rap", "neo-soul"],
+    "booking_email": "vinyl@centerstage-atlanta.com"
+  },
+  {
+    "id": "v008", "name": "Rickshaw Stop", "city": "San Francisco",
+    "location": {"lat": 37.7753, "lon": -122.4212},
+    "capacity_min": 150, "capacity_max": 400,
+    "tags": ["indie", "pop", "electronic", "dance-pop"],
+    "booking_email": "booking@rickshawstop.com"
+  },
+  {
+    "id": "v009", "name": "Mohawk", "city": "Austin",
+    "location": {"lat": 30.2672, "lon": -97.7352},
+    "capacity_min": 200, "capacity_max": 600,
+    "tags": ["rock", "punk", "alternative", "indie"],
+    "booking_email": "shows@mohawkaustin.com"
+  },
+  {
+    "id": "v010", "name": "Neumos", "city": "Seattle",
+    "location": {"lat": 47.6145, "lon": -122.3210},
+    "capacity_min": 200, "capacity_max": 650,
+    "tags": ["indie", "rock", "electronic", "experimental"],
+    "booking_email": "booking@neumos.com"
+  }
+]

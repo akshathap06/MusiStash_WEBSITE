@@ -1,0 +1,50 @@
+[
+  {
+    "id": "i001", "name": "Techstars Music",
+    "type": "accelerator", "geo": "Los Angeles",
+    "thesis_tags": ["music", "entertainment", "creator economy", "audio"],
+    "check_size": "$50K-$120K"
+  },
+  {
+    "id": "i002", "name": "Sound Ventures",
+    "type": "seed", "geo": "Los Angeles",
+    "thesis_tags": ["entertainment", "media", "streaming", "creator economy"],
+    "check_size": "$500K-$2M"
+  },
+  {
+    "id": "i003", "name": "Precursor Ventures",
+    "type": "pre-seed", "geo": "San Francisco",
+    "thesis_tags": ["creator economy", "media", "music"],
+    "check_size": "$100K-$500K"
+  },
+  {
+    "id": "i004", "name": "Crush Music Ventures",
+    "type": "angel", "geo": "New York",
+    "thesis_tags": ["music", "entertainment", "artist services"],
+    "check_size": "$25K-$250K"
+  },
+  {
+    "id": "i005", "name": "First Round Capital",
+    "type": "seed", "geo": "San Francisco",
+    "thesis_tags": ["consumer", "media", "marketplace"],
+    "check_size": "$500K-$3M"
+  },
+  {
+    "id": "i006", "name": "Creative Juice Fund",
+    "type": "pre-seed", "geo": "Los Angeles",
+    "thesis_tags": ["creator economy", "music", "audio", "fintech"],
+    "check_size": "$50K-$500K"
+  },
+  {
+    "id": "i007", "name": "Andreessen Music Scout",
+    "type": "scout", "geo": "San Francisco",
+    "thesis_tags": ["music", "entertainment", "audio", "streaming"],
+    "check_size": "$25K-$100K"
+  },
+  {
+    "id": "i008", "name": "500 Global",
+    "type": "accelerator", "geo": "San Francisco",
+    "thesis_tags": ["consumer", "media", "marketplace", "entertainment"],
+    "check_size": "$50K-$150K"
+  }
+]

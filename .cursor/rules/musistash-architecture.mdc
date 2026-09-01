@@ -1,0 +1,63 @@
+---
+description: MusiStash platform architecture and conventions
+globs: "**/*"
+---
+
+# MusiStash Platform Architecture
+
+## Overview
+MusiStash is a music industry intelligence platform connecting artists with managers, promoters, studios, venues, producers, and editors. It provides AI-powered artist analysis, audio analysis, venue recommendations, and business tools.
+
+## Repository Structure
+```
+helpmsRecover/
+├── MUSISTASHWEB/              # Main web app (monorepo)
+│   ├── src/                   # React frontend (Vite + TypeScript)
+│   ├── api-gateway/           # Python FastAPI unified backend
+│   ├── artist-intel-engine/   # C++20 audio analysis microservice
+│   ├── docker-compose.yml     # Local orchestration
+│   └── Dockerfile.frontend
+├── backend/                   # Legacy Python backend (being merged into api-gateway)
+└── musistash-mobile-clean/    # Capacitor mobile app
+```
+
+## Tech Stack
+
+### Frontend
+- **Build**: Vite 5 + React 18 + TypeScript
+- **UI**: shadcn/ui (Radix primitives) + Tailwind CSS
+- **Animation**: Framer Motion
+- **State**: React Query (TanStack) for server state
+- **Routing**: React Router v6
+- **Auth**: Supabase (Google OAuth)
+- **Mobile**: Capacitor (iOS/Android)
+- **HTTP**: Axios
+
+### Backend (api-gateway — unified)
+- **Framework**: FastAPI + Uvicorn
+- **Database**: PostgreSQL 16 with pgvector for similarity search
+- **Cache**: Redis 7
+- **LLM**: Ollama (Mistral 7B) + Google Gemini (fallback/enrichment)
+- **Audio**: C++ engine (Crow HTTP) at port 8090
+- **Music Data**: MusicBrainz (free) + Spotify API + Last.fm
+- **ORM**: SQLAlchemy async + asyncpg
+
+### Infrastructure
+- **Local**: Docker Compose (postgres, redis, ollama, aie-engine, api-gateway, frontend)
+- **Deploy**: Render (backend) + Vercel (frontend)
+- **CI/CD**: GitHub Actions
+
+## Conventions
+- Frontend API config lives in `src/config/api.ts` — all endpoints go through BACKEND_URL
+- Backend routes follow `/api/{domain}/{action}` pattern
+- Use Supabase for auth, api-gateway for all data operations
+- Audio uploads go through api-gateway which proxies to C++ engine
+- All LLM calls should try Ollama first, fall back to Gemini
+- Use pgvector for similarity/recommendation features
+- Redis caches expensive API calls (MusicBrainz, Spotify, LLM outputs)
+
+## Key Patterns
+- Factory pattern for audio analysis (AudioAnalysisFactory)
+- Agentic endpoints under `/api/agent/*` for manager dashboard features
+- Internal portal endpoints under `/internal/*` routes
+- Trial endpoints under `/api/trial/*` for unauthenticated demos

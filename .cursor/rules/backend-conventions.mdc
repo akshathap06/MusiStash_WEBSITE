@@ -1,0 +1,38 @@
+---
+description: Backend coding conventions for MusiStash API gateway
+globs: "MUSISTASHWEB/api-gateway/**/*.py,backend/**/*.py"
+---
+
+# Backend Conventions
+
+## API Gateway (primary backend)
+- FastAPI with async handlers
+- SQLAlchemy async for database operations
+- Redis for caching (cache expensive external API calls)
+- Ollama for LLM — always try Ollama first, Gemini as fallback
+- C++ engine at AIE_ENGINE_URL for audio analysis
+
+## Route Patterns
+- `GET /health` — always return service status for all dependencies
+- `/api/agent/*` — agentic manager features (auth required)
+- `/api/trial/*` — demo/trial features (no auth)
+- `/api/ai-manager/*` — AI business tools
+- `/analyze-artist/{name}` — artist analysis (public)
+
+## Error Handling
+- Return structured JSON errors with `detail` field
+- Use FastAPI's HTTPException for 4xx/5xx
+- Log errors with context (endpoint, input params)
+- Graceful degradation: if a service is down, return partial results
+
+## External APIs
+- MusicBrainz: rate-limited to 1 req/s, always cache in Redis
+- Spotify: use spotipy with client credentials flow
+- Gemini: use google-generativeai, handle quota errors
+- Cache TTL: 1 hour for music data, 24 hours for static metadata
+
+## Database
+- PostgreSQL with pgvector extension
+- Tables: analyses, tracks, artist_profiles, feedback, catalog_embeddings
+- Use parameterized queries, never string interpolation
+- Alembic for migrations

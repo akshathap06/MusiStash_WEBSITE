@@ -1,0 +1,25 @@
+node_modules/
+.DS_Store
+*.pyc
+__pycache__/
+.env
+.env.local
+.env.production
+.vite/
+.vercel
+dist/
+*.tsbuildinfo
+bun.lock
+
+# Python
+backend/venv/
+backend/.env
+api-gateway/.venv/
+api-gateway/__pycache__/
+api-gateway/.env
+api-gateway/alembic/versions/__pycache__/
+
+# C++ engine
+artist-intel-engine/build/
+artist-intel-engine/.cache/
+artist-intel-engine/*.idx
