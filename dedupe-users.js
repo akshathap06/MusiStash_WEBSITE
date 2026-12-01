@@ -1,7 +1,12 @@
 const { createClient } = require('@supabase/supabase-js');
 
 const SUPABASE_URL = 'https://dwbetxanfumneukrqodd.supabase.co';
-const SERVICE_ROLE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR3YmV0eGFuZnVtbmV1a3Jxb2RkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1MjgwMjYzNiwiZXhwIjoyMDY4Mzc4NjM2fQ.9Z305ejK2hOon6JD0K-xBZfypvKrTTAdBARjKmMfRDs';
+// Never commit this key. Run with: SUPABASE_SERVICE_ROLE_KEY=... node dedupe-users.js
+const SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
+if (!SERVICE_ROLE_KEY) {
+  console.error('Missing SUPABASE_SERVICE_ROLE_KEY environment variable.');
+  process.exit(1);
+}
 
 const supabase = createClient(SUPABASE_URL, SERVICE_ROLE_KEY);
 
