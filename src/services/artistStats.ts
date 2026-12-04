@@ -69,8 +69,11 @@ export const getMusicBrainzArtist = async (name: string) => {
 // Get Last.fm artist info
 export const getLastFmArtist = async (name: string) => {
   try {
-    // Note: In a production app, this API key should be stored securely
-    const API_KEY = '1a11aeb9b81ad4133702fc7f57845d35';
+    // Read from the environment instead of hardcoding it in source control.
+    const API_KEY = import.meta.env.VITE_LASTFM_API_KEY;
+    if (!API_KEY) {
+      return null;
+    }
     
     const response = await axios.get(
       `https://ws.audioscrobbler.com/2.0/?method=artist.getinfo&artist=${encodeURIComponent(name)}&api_key=${API_KEY}&format=json`
